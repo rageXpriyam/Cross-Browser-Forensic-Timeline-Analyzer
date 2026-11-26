@@ -19,6 +19,11 @@ Use `--tz-offset 5.5` to show times in IST. Default is UTC (forensic standard).
 
 ## Analyse real browsers
 ```
+↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓(use below command for actual use)↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓
+python main.py --auto --tz-offset 5.5 --open
+
+
+↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑
 python main.py --auto                      # detect this PC's Chrome / Edge / Firefox profiles
 python main.py --chrome "C:\Users\X\AppData\Local\Google\Chrome\User Data\Default\History" ^
                --edge   "C:\Users\X\AppData\Local\Microsoft\Edge\User Data\Default\History" ^
